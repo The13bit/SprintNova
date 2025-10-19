@@ -8,24 +8,16 @@ export default function Navbar() {
   const [state, setState] = React.useState(false);
 
   const menus = [
-    { title: "Home", path: "/" },
-    // { title: "Register", path: "/your-path" },
-    { title: "Points Table", path: "/Points" },
-    { title: "Secretaries", path: "/#secretaries" },
-    { title: "Admin", path: "/#admin" },
-    { title: "Schedule", path: "/schedule" },
-    {
-      title: "Winners Phase 1",
-      path: "/phase1Winners",
-    },
-    {
-      title: "Winners Phase 2",
-      path: "/phase2Winners",
-    },
-    {
-      title:"Register",
-      path:"/Register"
-    }
+     { title: "Event Types", path: "/addEventTypes" },
+    { title: "Event Phases", path: "/addEventPhases" },
+    { title: "Event Categories", path: "/addEventCategories" },
+    { title: "Branches", path: "/addBranches" },
+    { title: "Academic Years", path: "/addAcademicYears" },
+    { title: "Main Events", path: "/addMainEvents" },
+    { title: "Organizing Team", path: "/addOrganizingTeamMembers" },
+    { title: "Sub Events", path: "/addSubEvents" },
+    { title: "Winners", path: "/addWinners" },
+    { title: "Event Organizers", path: "/addMainEventOrganizers" },
     // { title: "Schedule", path: "/your-path" },
     // { title: "Winners", path: "/your-path" },
     // { title: "Gallery", path: "/your-path" },
@@ -37,7 +29,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between py-3 md:py-5 md:block">
           <Link href="/" className="flex gap-3">
            
-            <h1 className="logoh1 text-3xl font-bold sparks-grad">
+            <h1 className="logoh1 text-3xl font-bold ">
               <span className="inline-block">SPARX</span>
             </h1>
           </Link>
@@ -59,7 +51,7 @@ export default function Navbar() {
             {menus.map((item, idx) => (
               <li
                 key={idx}
-                className="sparks-grad"
+                className=""
               >
                 <Link className="headercontent" href={item.path}>
                   <span className="inline-block">{item.title}</span>

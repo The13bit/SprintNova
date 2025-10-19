@@ -25,11 +25,15 @@
     "lucide-react": "^0.439.0",
     "motion": "^11.13.5",
     "next": "14.2.9",
+    "nodemailer": "^7.0.9",
     "react": "^18",
     "react-dom": "^18",
+    "react-markdown": "^10.1.0",
+    "recharts": "^3.3.0",
     "sharp": "^0.33.5",
     "tailwind-merge": "^2.5.2",
-    "tailwindcss-animate": "^1.0.7"
+    "tailwindcss-animate": "^1.0.7",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "@types/react": "19.0.12",
